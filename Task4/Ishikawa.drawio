@@ -1,0 +1,91 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="b7a7eaba-c6c5-6fbe-34ae-1d3a4219ac39">
+    <mxGraphModel dx="1678" dy="999" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1.5" pageWidth="1169" pageHeight="826" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" style=";html=1;" />
+        <mxCell id="1" style=";html=1;" parent="0" />
+        <mxCell id="279d4c6e8b4f5ae2-2" value="" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=35;" parent="1" vertex="1">
+          <mxGeometry x="573.88" y="597.66" width="20" height="310.16" as="geometry" />
+        </mxCell>
+        <mxCell id="279d4c6e8b4f5ae2-5" value="" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;" parent="1" vertex="1">
+          <mxGeometry x="939.25" y="159.75" width="20" height="919.5" as="geometry" />
+        </mxCell>
+        <mxCell id="279d4c6e8b4f5ae2-6" value="" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=155;" parent="1" vertex="1">
+          <mxGeometry x="591.71" y="287.94" width="20" height="340.78" as="geometry" />
+        </mxCell>
+        <mxCell id="279d4c6e8b4f5ae2-9" value="&lt;span style=&quot;font-weight: 600; color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 15px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;Инфраструктура&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;shadow=1;strokeWidth=2;fontSize=20;" parent="1" vertex="1">
+          <mxGeometry x="380" y="260" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="279d4c6e8b4f5ae2-12" value="Персонал" style="rounded=1;whiteSpace=wrap;html=1;shadow=1;strokeWidth=2;fontSize=20;" parent="1" vertex="1">
+          <mxGeometry x="350" y="880" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="279d4c6e8b4f5ae2-15" value="Низкая производительность" style="ellipse;whiteSpace=wrap;html=1;rounded=1;shadow=1;strokeWidth=2;fontSize=20;" parent="1" vertex="1">
+          <mxGeometry x="1410" y="545" width="189" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="279d4c6e8b4f5ae2-16" value="Высокая задержка сети между компонентами&amp;nbsp; &amp;nbsp;" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" parent="1" vertex="1">
+          <mxGeometry x="530" y="401" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="279d4c6e8b4f5ae2-19" value="Отсутствие культуры разработки&lt;br&gt;&amp;nbsp;с фокусом на производительность" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=bottom;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" parent="1" vertex="1">
+          <mxGeometry x="506" y="706" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="279d4c6e8b4f5ae2-22" value="Отсутствие кеширования в критичных местах&amp;nbsp; &amp;nbsp;" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" parent="1" vertex="1">
+          <mxGeometry x="570" y="485" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="279d4c6e8b4f5ae2-25" value="Нехватка навыков работы с &lt;br&gt;инструментами мониторинга" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=bottom;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" parent="1" vertex="1">
+          <mxGeometry x="557" y="635" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-1" value="Слабая масштабируемость СУБД&amp;nbsp; &amp;nbsp;" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" vertex="1" parent="1">
+          <mxGeometry x="482.5" y="312.5" width="25" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-2" value="" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=155;" vertex="1" parent="1">
+          <mxGeometry x="842.85" y="287.94000000000005" width="20" height="340.78" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-3" value="Программное обеспечение" style="rounded=1;whiteSpace=wrap;html=1;shadow=1;strokeWidth=2;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry x="631.14" y="230" width="150" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-4" value="Блокирующие вызовы &lt;br&gt;(Synchronous I/O)" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=bottom;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" vertex="1" parent="1">
+          <mxGeometry x="781.14" y="401" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-5" value="Утечки памяти&amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;br&gt;(Memory Leaks)&amp;nbsp; &amp;nbsp;&amp;nbsp;" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=bottom;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" vertex="1" parent="1">
+          <mxGeometry x="821.14" y="485" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-6" value="Неоптимальные запросы к БД &lt;br&gt;(N+1, индексы)&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" vertex="1" parent="1">
+          <mxGeometry x="741.14" y="320" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-7" value="" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=155;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="279" width="20" height="340.78" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-8" value="Интеграция" style="rounded=1;whiteSpace=wrap;html=1;shadow=1;strokeWidth=2;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry x="939.25" y="247.94" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-9" value="Частые и тяжелые &lt;br&gt;payload-ы в API" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=bottom;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" vertex="1" parent="1">
+          <mxGeometry x="1089" y="392" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-10" value="Отсутствие буферизации&lt;br&gt;&amp;nbsp;(Message Broker)" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=bottom;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" vertex="1" parent="1">
+          <mxGeometry x="1129" y="476" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-11" value="Каскадные&lt;br&gt;&amp;nbsp;задержки (p2p)&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" vertex="1" parent="1">
+          <mxGeometry x="1049" y="311" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-12" value="Недостаток знаний по &lt;br&gt;профилированию&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" vertex="1" parent="1">
+          <mxGeometry x="450" y="781" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-17" value="" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=35;" vertex="1" parent="1">
+          <mxGeometry x="893.08" y="599.8298633918473" width="20" height="310.16" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-18" value="Cell 4" style="rounded=1;whiteSpace=wrap;html=1;shadow=1;strokeWidth=2;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry x="669.2" y="882.1698633918473" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-19" value="Производительность &lt;br&gt;не учитывается при приёмке" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=bottom;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" vertex="1" parent="1">
+          <mxGeometry x="825.2" y="708.1698633918473" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-20" value="Медленная реакция &lt;br&gt;на инциденты" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=bottom;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" vertex="1" parent="1">
+          <mxGeometry x="876.2" y="637.1698633918473" width="20" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_qq88wTVIXa3BmyM2wVA-21" value="Отсутствие нагрузочного &lt;br&gt;тестирования" style="html=1;shadow=0;dashed=0;align=right;verticalAlign=bottom;shape=mxgraph.arrows2.arrow;dy=0.5;dx=15;direction=north;notch=0;rounded=0;strokeWidth=1;fontSize=20;rotation=90;horizontal=0;labelPosition=left;verticalLabelPosition=middle;" vertex="1" parent="1">
+          <mxGeometry x="769.2" y="783.1698633918473" width="20" height="110" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
